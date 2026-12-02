@@ -2,6 +2,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+
+    <!-- Actividad 8: necesario para Firebase Firestore y para Retrofit -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:name=".DAMFlixApplication"
         android:allowBackup="true"

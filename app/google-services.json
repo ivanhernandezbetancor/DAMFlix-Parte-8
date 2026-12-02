@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416883757793",
+    "project_id": "damflix-cloud-6e537",
+    "storage_bucket": "damflix-cloud-6e537.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416883757793:android:a9fad5eb80d936982fdda0",
+        "android_client_info": {
+          "package_name": "com.example.damflix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoxpz0uoojYX1E54jZLOay1M41c8dqUKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

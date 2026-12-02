@@ -3,13 +3,13 @@
 
     <!-- Actividad 1 -->
 
-     <string name="avatar_desc">Avatar del usuario</string>
-     <string name="user_name">Ivan HB</string>
-     <string name="user_rol">Crítico de Cine</string>
-     <string name="estadisticas_peliculas">%1$d Películas Vistas</string>
-     <string name="estadisticas_resenas">%1$d Reseñas</string>
+    <string name="avatar_desc">Avatar del usuario</string>
+    <string name="user_name">Ivan HB</string>
+    <string name="user_rol">Crítico de Cine</string>
+    <string name="estadisticas_peliculas">%1$d Películas Vistas</string>
+    <string name="estadisticas_resenas">%1$d Reseñas</string>
 
-     <!-- Actividad 2 -->
+    <!-- Actividad 2 -->
 
     <string name="titulo_pelicula">Título de la Película</string>
     <string name="director_pelicula">Director/a</string>
@@ -31,13 +31,13 @@
     <!--  <string name="director_anio">%1$s • %2$d</string> -->
 
 
-     <!-- Actividad 6 -->
+    <!-- Actividad 6 -->
 
     <string name="titulo_app">DAMFlix</string>
     <string name="cabecera_drawer">DAMFlix - Room ORM</string>
     <string name="abrir_menu">Abrir Menú</string>
     <string name="menu_inicio">Inicio</string>
-    <string name="menu_catalogo">Catálogo</string>
+    <string name="menu_catalogo">Mi Catálogo Nube</string>
     <string name="menu_anadir_pelicula">Añadir Película</string>
     <string name="favorito">Favorito</string>
     <string name="director_anio">%1$s • %2$d</string>
@@ -48,11 +48,36 @@
     <string name="menu_detalle">Detalle</string>
     <string name="detalle_volver">← Volver al Catálogo</string>
     <string name="detalle_cargando">Cargando datos de Room en segundo plano...</string>
-    <string name="detalle_director">Director/a: %1$s</string>
+    <string name="detalle_director">Director/a o Cadena: %1$s</string>
     <string name="detalle_anio">Año de estreno: %1$d</string>
     <string name="detalle_vista">Estado: Ya vista</string>
     <string name="detalle_pendiente">Estado: Pendiente de ver</string>
     <string name="detalle_no_encontrada">Película no encontrada.</string>
     <string name="detalle_favorita">Favorita: Sí</string>
     <string name="detalle_no_favorita">Favorita: No</string>
+
+    <!-- Actividad 8 -->
+
+    <string name="menu_alta">Añadir Película</string>
+    <string name="menu_explorar">Explorar Online</string>
+    <string name="titulo_nueva_pelicula">Nueva Película en Nube</string>
+    <string name="titulo_editar_pelicula">Editar Película</string>
+    <string name="label_titulo">Título de la película</string>
+    <string name="label_director">Director / Cadena</string>
+    <string name="label_anio">Año de estreno</string>
+    <string name="label_ya_vista">Ya he visto esta película</string>
+    <string name="label_buscar_api">Buscar producción online...</string>
+    <string name="btn_guardar">Guardar en Firestore</string>
+    <string name="btn_actualizar">Actualizar Película</string>
+    <string name="btn_volver">← Volver al Catálogo</string>
+    <string name="btn_importar_nube">Guardar en mi nube</string>
+    <string name="btn_reintentar">Reintentar</string>
+    <string name="msg_catalogo_vacio">No hay películas en tu nube todavía.</string>
+    <string name="estado_vista">Estado: Ya vista</string>
+    <string name="estado_pendiente">Estado: Pendiente de ver</string>
+    <string name="desc_favorito">Marcar como favorita</string>
+    <string name="desc_editar">Editar película</string>
+    <string name="desc_eliminar">Eliminar película</string>
+    <string name="error_sin_conexion">No hay conexión a Internet. Revisa tu red.</string>
+    <string name="error_servidor_http">Error al consultar el catálogo remoto.</string>
 </resources>
